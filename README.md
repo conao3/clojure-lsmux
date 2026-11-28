@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="lsmux: Routes Language Server Protocol requests to many language servers and merges their replies" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="lsmux: Planned multiplexer for Language Server Protocol servers, with only a stub so far" width="880"></p>
 
-<p align="center"><strong>Routes Language Server Protocol requests to many language servers and merges their replies</strong></p>
+<p align="center"><strong>Planned multiplexer for Language Server Protocol servers, with only a stub so far</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/clojure-lsmux" alt="License"></a> <a href="https://github.com/conao3/clojure-lsmux/stargazers"><img src="https://img.shields.io/github/stars/conao3/clojure-lsmux?style=flat" alt="GitHub stars"></a></p>
 
