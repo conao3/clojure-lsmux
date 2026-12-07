@@ -238,14 +238,14 @@
       "hash": "sha256-sAogZY/OzCvRNBAx85T1LWjFP7SAxEVBNMyqwgTqWTE="
     },
     {
-      "mvn-path": "metosin/malli/0.20.3/malli-0.20.3.jar",
+      "mvn-path": "metosin/malli/0.20.4/malli-0.20.4.jar",
       "mvn-repo": "https://repo.clojars.org/",
-      "hash": "sha256-h6oGUdxRSnCGbCLRVqSWjCt2QBW9M29B6ycLOKuPW4E="
+      "hash": "sha256-iEAXd9gINr9al8uWgi/J3IsYgNiylivRevwL/IvuQ7o="
     },
     {
-      "mvn-path": "metosin/malli/0.20.3/malli-0.20.3.pom",
+      "mvn-path": "metosin/malli/0.20.4/malli-0.20.4.pom",
       "mvn-repo": "https://repo.clojars.org/",
-      "hash": "sha256-qClTqQeSJYy+wx6Cq+H+wtPXzMNvdrgYzLMtk7Fwbso="
+      "hash": "sha256-u0yjcxlqupBmb0RDBo5lbpIb43kq/AtN/W5YkjjlMjM="
     },
     {
       "mvn-path": "mvxcvi/arrangement/2.1.0/arrangement-2.1.0.jar",
@@ -408,14 +408,14 @@
       "hash": "sha256-a4Xep1oJ8esIyMwYobMSCj/QSKY0N1ehtr6Xmrb5EM8="
     },
     {
-      "mvn-path": "org/clojure/clojure/1.12.7/clojure-1.12.7.jar",
+      "mvn-path": "org/clojure/clojure/1.12.8/clojure-1.12.8.jar",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-l90aZ52WxCYTO05LfTnuGtjEmtfvXF16r2kbVuavjwo="
+      "hash": "sha256-f70jN+NKxXy1AdGyI4yiVEU14s1i3icdOAD40q/P/7c="
     },
     {
-      "mvn-path": "org/clojure/clojure/1.12.7/clojure-1.12.7.pom",
+      "mvn-path": "org/clojure/clojure/1.12.8/clojure-1.12.8.pom",
       "mvn-repo": "https://repo1.maven.org/maven2/",
-      "hash": "sha256-jAP2w60niAFaqC7BgrM96qyvQzcHkea1DlujhMMatys="
+      "hash": "sha256-rmomS6HkmlULdsb38XWRyXGXxaUbSteKUnTMabckjC0="
     },
     {
       "mvn-path": "org/clojure/core.async/1.5.648/core.async-1.5.648.jar",
